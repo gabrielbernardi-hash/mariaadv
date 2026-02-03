@@ -1,0 +1,350 @@
+    * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    header {
+        max-width: 100%;
+        height: auto;
+        background: url('novofundo.png');
+        background-position: center center;
+        position: relative;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        background: #f7f5f2;
+    }
+
+
+    .img {
+        display: block;
+        margin: 0 auto;
+        padding: 5px;
+        left: 50%;
+    }
+
+    .menu a:hover {
+        color: #ffcc99;
+    }
+
+    .menu {
+        position: sticky;
+        top: 0;
+        width: 100%;
+        background: #3b2417;
+        padding: 20px 0;
+        transition: all 0.3s ease;
+        z-index: 999;
+    }
+
+    .menu ul {
+        list-style: none;
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+    }
+
+    .menu a {
+        color: #fff;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    .secaotitulo {
+        width: 100%;
+        padding-top: 10px;
+        padding-left: 100px;
+        text-align: center;
+    }
+
+    .textabouttitulo {
+        color: #4b2e1e;
+        height: auto;
+        padding-top: 40px;
+        text-align: left;
+    }
+
+    .textabout {
+        color: #777;
+        height: auto;
+        padding-top: 40px;
+        text-align: left;
+    }
+
+    .foto {
+        margin: 70px;
+        float: right;
+        height: 20%;
+        width: 20%;
+        box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.5);
+        border-radius: 15px;
+    }
+
+    .container {
+        position: relative;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        /* 2 colunas */
+        justify-content: left;
+        align-items: center;
+        max-width: 500px;
+        flex-wrap: wrap;
+        z-index: 1;
+    }
+
+    .container .card {
+        position: relative;
+        width: 500px;
+        height: 150px;
+        margin: 30px;
+        box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.5);
+        border-radius: 15px;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+    }
+
+    .container .card .content {
+        color: #777;
+        padding: 20px;
+        text-align: center;
+        transform: translateY(100px);
+        opacity: 0;
+        transition: 0.5s;
+    }
+
+    .container .card:hover .content {
+        transform: translateY(0px);
+        opacity: 1;
+    }
+
+    .container .card h3 {
+        padding: 15px;
+        text-align: center;
+        color: #4b2e1e;
+    }
+
+    .localizacao {
+        background: #f7f5f2;
+        padding: 80px 20px;
+        text-align: center;
+    }
+
+    .local-container {
+        max-width: 1100px;
+        height: 520px;
+        margin: 0 auto;
+        background: #ffffff;
+        padding: 40px;
+        border-radius: 16px;
+        box-shadow: 10px 10px 20px rgba(0,0,0, 0.5);
+    }
+
+    .local-container h2 {
+        color: #4b2e1e;
+    }
+
+    .local-container p{
+        color: #777;
+    }
+
+    .info {
+        text-align: left;
+        position: relative;
+        top: 50px
+
+    }
+
+    .local-container h3 {
+        color: #4b2e1e;
+        text-align: left;
+    }
+
+    .local-container iframe {
+        border: none;
+        width: 750px;
+        height: 350px;
+        border-radius: 12px;
+        position: relative;
+        bottom: 160px;
+        left: 120px;
+
+    }
+    
+    .btn {
+        margin-top: 15px;
+        padding: 12px 22px;
+        background: #3b2417;
+        color: #fff;
+        border-radius: 8px;
+        text-decoration: none;
+    }
+
+    .contato {
+        background-color: #f7f5f2;
+        padding: 80px 20px;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .contato-container {
+        max-width: 600px;
+        margin: 0 auto;
+        background: #ffffff;
+        padding: 40px;
+        border-radius: 16px;
+        box-shadow: 10px 10px 20px rgba(0,0,0, 0.5);
+    }  
+    .contato h2 {
+        color: #4b2e1e;
+        text-align: center;
+        margin-bottom: 10px;
+        font-size: 32px;
+    }
+
+    .contato p {
+        text-align: center;
+        margin-bottom: 30px;
+        color: #555;
+    }
+
+  
+
+.campo {
+  margin-bottom: 20px;
+}
+
+.campo label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+.campo input, .campo textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #25D366;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1ebe5d;
+}
+
+#mascote-whats {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  cursor: pointer;
+  z-index: 9999;
+}
+
+#mascote-whats img {
+  width: 160px;
+  transition: transform 0.3s;
+
+}
+
+#mascote-whats:hover img {
+  transform: scale(1.1);
+}
+
+#mascote-whats .fala {
+  position: absolute;
+  bottom: 250px;
+  right: 0;
+  background: #25d366;
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 14px;
+  max-width: 200px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+#mascote-whats .fala::after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  right: 20px;
+  border-width: 10px 10px 0;
+  border-style: solid;
+  border-color: #25d366 transparent transparent;
+}
+
+#mascote-whats {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  cursor: pointer;
+  z-index: 9999;
+}
+
+#mascote-whats img {
+  width: 200px;
+  transition: transform 0.3s;
+}
+
+#mascote-whats:hover {
+  transform: scale(1.1);
+}
+
+#mascote-whats .fala {
+  position: absolute;
+  bottom: 290px;
+  right: 25px;
+  background: #25d366;
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 14px;
+  max-width: 250px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+
+#mascote-whats .fala::after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  right: 20px;
+  border-width: 10px 10px 0;
+  border-style: solid;
+  border-color: #25d366 transparent transparent;
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+#mascote-whats .fala {
+  animation: bounce 1.5s infinite;
+}
+
+.rights{
+  color: #777;
+  padding-bottom: 10px;
+  text-align: center;
+}
+
+.none {
+    text-decoration: none;
+    color: #777;
+}
